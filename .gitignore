@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+*.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
